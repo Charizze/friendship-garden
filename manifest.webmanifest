@@ -1,0 +1,26 @@
+{
+ "name": "The Friendship Garden",
+ "short_name": "Garden",
+ "description": "A private garden of the people in your life.",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#cfb2ec",
+ "theme_color": "#cfb2ec",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
